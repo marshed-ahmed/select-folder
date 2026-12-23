@@ -123,10 +123,3 @@ git clone https://github.com/marshed-ahmed/select-folder.git
 If `winget` is not recognized, use the installer from https://git-scm.com/download/win. On a work or university computer, you may need to ask IT.
  
 To skip Git, use **Code > Download ZIP** on the repository page and extract it, or use the single-file download under [Get the script from GitHub](#get-the-script-from-github).**
-
-| Problem | What to try |
-|---|---|
-| `python` is not recognized | Use `py .\select_folder.py`, or install Python and add it to PATH |
-| `No module named 'tkinter'` | Re-run the Python installer and enable **tcl/tk and IDLE** |
-| `can't open file` | Use `cd` to go to the folder that contains the script |
-| Download returns 404 | Check the username, repository, branch and file path. Private repositories also return 404, so clone instead |
