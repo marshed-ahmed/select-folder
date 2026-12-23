@@ -49,13 +49,11 @@ If `python` is not recognized, try `py` instead.
 
 ## Get the script from GitHub
 
-Replace `YOUR-USERNAME` and `YOUR-REPO` with the repository's details.
-
 **Option 1: clone the repository**
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
+git clone https://github.com/marshed-ahmed/select-folder.git
+cd select-folder
 ```
 
 To update it later, run `git pull` inside that folder.
@@ -63,7 +61,7 @@ To update it later, run `git pull` inside that folder.
 **Option 2: download only the script** (public repositories)
 
 ```powershell
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPO/main/select_folder.py" -OutFile "select_folder.py"
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/marshed-ahmed/select-folder/main/select_folder.py" -OutFile "select_folder.py"
 ```
 
 This assumes the file is at the top level of the `main` branch.
