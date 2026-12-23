@@ -15,7 +15,6 @@ from tkinter import filedialog, messagebox, scrolledtext, ttk
 FILE_TYPES = [
     ("smt files (.smt)", ".smt", ""),
     ("tiff files (.tif)", ".tif", ""),
-    ("PDF files (.pdf)", ".pdf", ""),
     ("traces files (.traces)", ".traces", "Old_style_traces"),
 ]
 
