@@ -62,6 +62,7 @@ To update it later, run `git pull` inside that folder.
 
 ```powershell
 Invoke-WebRequest -Uri "https://raw.githubusercontent.com/marshed-ahmed/select-folder/main/select_folder.py" -OutFile "select_folder.py"
+python .\select_folder.py
 ```
 
 This assumes the file is at the top level of the `main` branch.
